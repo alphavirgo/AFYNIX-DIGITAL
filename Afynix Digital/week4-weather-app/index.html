@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyCast — Real-Time Meteorological Intelligence</title>
+    <meta name="description" content="Live weather forecasts powered by the Open-Meteo REST API. Built during Afynix Digital Internship Week 4.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="weather-viewport">
+        <div class="weather-card glass-card">
+            <!-- Header Nav -->
+            <div class="card-header-nav">
+                <a href="../index.html" class="back-to-hub-btn" title="Return to Internship Hub">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                    <span>Back to Hub</span>
+                </a>
+                <span class="app-tag">SkyCast Weather v2.0</span>
+            </div>
+
+            <!-- Search Form -->
+            <form id="weatherForm" class="search-form">
+                <div class="search-input-wrap">
+                    <input type="text" id="cityInput" placeholder="Search city (e.g. Taxila, London, New York)..." autocomplete="off" required>
+                    <button type="submit" id="searchBtn" class="search-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                    </button>
+                </div>
+                <button type="button" id="geoBtn" class="geo-btn" title="Use current location">
+                    📍 My Location
+                </button>
+            </form>
+
+            <!-- Loading Skeleton -->
+            <div id="loadingSkeleton" class="skeleton-container hidden">
+                <div class="skeleton-line title"></div>
+                <div class="skeleton-box"></div>
+            </div>
+
+            <!-- Error State -->
+            <div id="errorMsg" class="error-box hidden" role="alert"></div>
+
+            <!-- Weather Display Area -->
+            <div id="weatherResult" class="weather-result">
+                <!-- Current Weather Main Card -->
+                <div class="current-weather">
+                    <div class="location-heading">
+                        <h1 id="cityName">Taxila</h1>
+                        <span id="countryCode" class="country-pill">PK</span>
+                    </div>
+
+                    <div class="temp-hero">
+                        <div class="weather-icon-large" id="weatherIcon">☀️</div>
+                        <div class="temp-display">
+                            <span id="temperature">28</span><span class="unit">°C</span>
+                        </div>
+                    </div>
+
+                    <p id="condition" class="condition-text">Clear Sky</p>
+                    <p class="updated-time">Updated: <span id="lastUpdated">Just now</span></p>
+
+                    <!-- Metrics Grid -->
+                    <div class="metrics-grid">
+                        <div class="metric-card">
+                            <span class="metric-icon">💧</span>
+                            <div>
+                                <span class="metric-label">Humidity</span>
+                                <strong id="humidity" class="metric-value">45%</strong>
+                            </div>
+                        </div>
+
+                        <div class="metric-card">
+                            <span class="metric-icon">💨</span>
+                            <div>
+                                <span class="metric-label">Wind Speed</span>
+                                <strong id="windSpeed" class="metric-value">12 km/h</strong>
+                            </div>
+                        </div>
+
+                        <div class="metric-card">
+                            <span class="metric-icon">🌡️</span>
+                            <div>
+                                <span class="metric-label">Apparent Temp</span>
+                                <strong id="feelsLike" class="metric-value">29°C</strong>
+                            </div>
+                        </div>
+
+                        <div class="metric-card">
+                            <span class="metric-icon">☀️</span>
+                            <div>
+                                <span class="metric-label">UV Index</span>
+                                <strong id="uvIndex" class="metric-value">Moderate</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5-Day Forecast -->
+                <div class="forecast-section">
+                    <h3>5-Day Extended Forecast</h3>
+                    <div class="forecast-grid" id="forecastGrid">
+                        <!-- Forecast items injected via JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>&copy; 2026 SkyCast. Open-Meteo API Integration (Afynix Digital Internship Week 4).</p>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>

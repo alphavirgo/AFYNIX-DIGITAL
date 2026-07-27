@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AuraBuds Pro — Next-Gen Spatial Wireless Earphones</title>
+    <meta name="description"
+        content="Experience spatial audio, active noise cancellation, and 30-hour battery life with AuraBuds Pro. Enterprise luxury e-commerce landing page.">
+
+    <!-- OpenGraph Metadata -->
+    <meta property="og:title" content="AuraBuds Pro | Next-Gen Wireless Audio">
+    <meta property="og:description"
+        content="Immerse yourself in pure studio sound with active noise cancellation and ergonomic glass design.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Sticky Glass Navbar -->
+    <header class="site-header" id="top">
+        <div class="container nav-wrap">
+            <a href="../index.html" class="back-to-hub-btn" title="Return to Internship Hub">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M19 12H5M12 19l-7-7 7-7" />
+                </svg>
+                <span>Back to Hub</span>
+            </a>
+
+            <a href="#top" class="logo">
+                <span class="logo-icon">🎧</span> AuraBuds<span class="logo-accent">.pro</span>
+            </a>
+
+            <!-- Search Bar -->
+            <div class="search-box">
+                <input type="text" placeholder="Search product specs, colors..." id="searchInput">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <circle cx="11" cy="11" r="8" />
+                    <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                </svg>
+            </div>
+
+            <!-- Header Actions (Wishlist & Cart) -->
+            <div class="nav-actions">
+                <button class="icon-btn" id="wishlistBtn" aria-label="View Wishlist">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path
+                            d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l8.78-8.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+                    </svg>
+                    <span class="badge" id="wishlistCount">0</span>
+                </button>
+
+                <button class="icon-btn cart-trigger" id="cartBtn" aria-label="Open Shopping Cart">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" />
+                        <line x1="3" y1="6" x2="21" y2="6" />
+                        <path d="M16 10a4 4 0 01-8 0" />
+                    </svg>
+                    <span class="badge" id="cartCount">0</span>
+                </button>
+
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Navigation Links Sub-bar -->
+        <nav class="sub-nav" id="subNav">
+            <div class="container sub-nav-wrap">
+                <ul class="nav-links">
+                    <li><a href="#overview" class="nav-link active">Overview</a></li>
+                    <li><a href="#features" class="nav-link">Hi-Fi Features</a></li>
+                    <li><a href="#editions" class="nav-link">Choose Edition</a></li>
+                    <li><a href="#specs" class="nav-link">Tech Specs</a></li>
+                    <li><a href="#reviews" class="nav-link">Reviews</a></li>
+                </ul>
+                <a href="#editions" class="btn btn-sm btn-primary">Pre-Order Now</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="overview">
+            <div class="hero-glow"></div>
+            <div class="container hero-wrap">
+                <div class="hero-text">
+                    <div class="rating-badge">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-text">4.9/5 from 2,400+ Verified Audiophiles</span>
+                    </div>
+                    <h1>Immerse Yourself in Spatial Pure Audio</h1>
+                    <p class="hero-sub">
+                        Engineered with custom high-excursion dynamic drivers, active hybrid noise cancellation, and a
+                        30-hour wireless charging case.
+                    </p>
+                    <div class="hero-pricing">
+                        <span class="price-current">$149</span>
+                        <span class="price-original">$189</span>
+                        <span class="discount-pill">Save 20% Today</span>
+                    </div>
+                    <div class="hero-actions">
+                        <button class="btn btn-primary btn-lg"
+                            onclick="addToCart('AuraBuds Pro', 149, 'Obsidian Black')">
+                            Add to Cart — $149
+                        </button>
+                        <a href="#features" class="btn btn-outline btn-lg">Explore Sound Engine</a>
+                    </div>
+                    <div class="shipping-perks">
+                        <span>🚚 Free Express Delivery</span>
+                        <span>🛡️ 2-Year Apple-Grade Warranty</span>
+                        <span>🔄 30-Day Risk-Free Returns</span>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="product-stage">
+                        <div class="floating-badge">Adaptive ANC 2.0</div>
+                        <img src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=700&q=80"
+                            alt="AuraBuds Pro Spatial Earphones" id="mainProductImg" class="product-hero-img">
+                        <div class="color-picker-widget">
+                            <span class="color-picker-label">Select Color Variant: <strong
+                                    id="selectedColorName">Obsidian Black</strong></span>
+                            <div class="color-dots">
+                                <button class="color-dot active" style="background:#111;" data-color="Obsidian Black"
+                                    data-img="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=700&q=80"
+                                    title="Obsidian Black"></button>
+                                <button class="color-dot" style="background:#F8FAFC; border:1px solid #CBD5E1;"
+                                    data-color="Arctic White"
+                                    data-img="https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=700&q=80"
+                                    title="Arctic White"></button>
+                                <button class="color-dot" style="background:#1E3A8A;" data-color="Midnight Navy"
+                                    data-img="https://images.unsplash.com/photo-1572536147248-ac59a8abfa4b?auto=format&fit=crop&w=700&q=80"
+                                    title="Midnight Navy"></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Showcase Section (CSS Grid) -->
+        <section id="features" class="features-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">Acoustic Precision</span>
+                    <h2 class="section-title">Why AuraBuds Pro Leads The Industry</h2>
+                    <p class="section-sub">Next-generation sound architecture designed for total acoustic purity.</p>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card glass-card">
+                        <div class="feature-icon">🔊</div>
+                        <h3>Spatial Hi-Fi Drivers</h3>
+                        <p>Custom dynamic drivers deliver punchy deep bass down to 10Hz and ultra-crisp harmonic highs
+                            up to 48kHz.</p>
+                    </div>
+
+                    <div class="feature-card glass-card">
+                        <div class="feature-icon">🛡️</div>
+                        <h3>Hybrid Active ANC</h3>
+                        <p>Dual inward and outward microphones sample environmental ambient noise 48,000 times per
+                            second to cancel up to 42dB.</p>
+                    </div>
+
+                    <div class="feature-card glass-card">
+                        <div class="feature-icon">🔋</div>
+                        <h3>30-Hour Battery Reserve</h3>
+                        <p>Enjoy 8 hours of continuous playback on a single charge plus 22 additional hours stored in
+                            the Qi-wireless charging case.</p>
+                    </div>
+
+                    <div class="feature-card glass-card">
+                        <div class="feature-icon">💧</div>
+                        <h3>IPX7 Sweat &amp; Water Proof</h3>
+                        <p>Engineered with hydrophobic mesh coating to withstand heavy gym sweat sessions, rainstorms,
+                            and intense outdoor activities.</p>
+                    </div>
+
+                    <div class="feature-card glass-card">
+                        <div class="feature-icon">⚡</div>
+                        <h3>Fast-Charge USB-C</h3>
+                        <p>Need power in a hurry? Just 10 minutes in the wireless magnetic case provides 3 full hours of
+                            continuous audio playback.</p>
+                    </div>
+
+                    <div class="feature-card glass-card">
+                        <div class="feature-icon">🎙️</div>
+                        <h3>Crystal Clear Calls</h3>
+                        <p>Beamforming triple-microphone array separates your voice from wind noise for studio-grade
+                            voice clarity during calls.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Editions & Pricing (Flexbox Cards) -->
+        <section id="editions" class="editions-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">Custom Fit</span>
+                    <h2 class="section-title">Choose Your Perfect Edition</h2>
+                    <p class="section-sub">Select the tier tailored to your daily listening requirements.</p>
+                </div>
+
+                <div class="editions-grid">
+                    <!-- Standard Edition -->
+                    <div class="price-card glass-card">
+                        <div class="card-tag">Essential</div>
+                        <h3>AuraBuds Lite</h3>
+                        <div class="price-amount">$99</div>
+                        <ul class="price-features">
+                            <li>✓ Standard Noise Isolation</li>
+                            <li>✓ 20 Hours Total Battery Life</li>
+                            <li>✓ IPX4 Water Resistance</li>
+                            <li>✓ 1-Year Warranty</li>
+                        </ul>
+                        <button class="btn btn-outline btn-full"
+                            onclick="addToCart('AuraBuds Lite', 99, 'Standard Gray')">
+                            Add Lite to Cart — $99
+                        </button>
+                    </div>
+
+                    <!-- Pro Edition (Featured) -->
+                    <div class="price-card glass-card popular">
+                        <div class="badge-best">MOST POPULAR</div>
+                        <div class="card-tag">Professional</div>
+                        <h3>AuraBuds Pro</h3>
+                        <div class="price-amount">$149 <span class="old-price">$189</span></div>
+                        <ul class="price-features">
+                            <li>✓ <strong>Adaptive Hybrid ANC 2.0</strong></li>
+                            <li>✓ <strong>30 Hours Total Battery Reserve</strong></li>
+                            <li>✓ <strong>Qi Wireless Charging Case</strong></li>
+                            <li>✓ IPX7 Waterproofing</li>
+                            <li>✓ 2-Year Express Warranty</li>
+                        </ul>
+                        <button class="btn btn-primary btn-full"
+                            onclick="addToCart('AuraBuds Pro', 149, 'Obsidian Black')">
+                            Pre-Order Pro — $149
+                        </button>
+                    </div>
+
+                    <!-- Studio Edition -->
+                    <div class="price-card glass-card">
+                        <div class="card-tag">Audiophile</div>
+                        <h3>AuraBuds Max Studio</h3>
+                        <div class="price-amount">$199</div>
+                        <ul class="price-features">
+                            <li>✓ Lossless LDAC Audio Codec</li>
+                            <li>✓ 40 Hours Extreme Playtime</li>
+                            <li>✓ Custom EQ Sound Profiles</li>
+                            <li>✓ Aircraft Grade Aluminum Case</li>
+                            <li>✓ 3-Year VIP Replacement Warranty</li>
+                        </ul>
+                        <button class="btn btn-outline btn-full"
+                            onclick="addToCart('AuraBuds Max Studio', 199, 'Titanium Gold')">
+                            Add Studio to Cart — $199
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Customer Reviews Section -->
+        <section id="reviews" class="reviews-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">Real Feedback</span>
+                    <h2 class="section-title">Loved by Thousands of Listener</h2>
+                </div>
+
+                <div class="reviews-grid">
+                    <div class="review-card glass-card">
+                        <div class="review-header">
+                            <span class="stars">★★★★★</span>
+                            <span class="verified">✓ Verified Buyer</span>
+                        </div>
+                        <p class="review-text">"The ANC on these easily competes with my $300 over-ear headphones. Super
+                            comfortable for 6+ hour study sessions!"</p>
+                        <div class="reviewer">
+                            <strong>Maryam Shakil.</strong>
+                            <span>Software Engineer, Islamabad</span>
+                        </div>
+                    </div>
+
+                    <div class="review-card glass-card">
+                        <div class="review-header">
+                            <span class="stars">★★★★★</span>
+                            <span class="verified">✓ Verified Buyer</span>
+                        </div>
+                        <p class="review-text">"Fast shipping, incredible bass response, and the battery case lasts
+                            nearly a whole week without needing a plug."</p>
+                        <div class="reviewer">
+                            <strong>Ayesha Waqar.</strong>
+                            <span>Business woman, Islamabad</span>
+                        </div>
+                    </div>
+
+                    <div class="review-card glass-card">
+                        <div class="review-header">
+                            <span class="stars">★★★★★</span>
+                            <span class="verified">✓ Verified Buyer</span>
+                        </div>
+                        <p class="review-text">"The design aesthetic is pure luxury. Fits snugly in my ear during
+                            workouts. Best purchase of the year!"</p>
+                        <div class="reviewer">
+                            <strong>Alina Mubeen.</strong>
+                            <span>Doctor, Lahore</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pre-order Newsletter Section -->
+        <section class="newsletter-section">
+            <div class="container">
+                <div class="newsletter-card glass-card">
+                    <h2>Get 10% Off Your First Order</h2>
+                    <p>Subscribe to receive exclusive VIP drops, software update notifications, and discount coupons.
+                    </p>
+                    <form id="newsletterForm" class="newsletter-form" novalidate>
+                        <input type="email" id="newsEmail" placeholder="Enter your email address..." required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                    <div id="newsStatus" class="form-status" role="status"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Shopping Cart Slide-Out Panel -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+        <div class="cart-drawer-header">
+            <h3>Your Shopping Cart (<span id="drawerCartCount">0</span>)</h3>
+            <button class="close-btn" id="closeCartBtn" aria-label="Close Cart">&times;</button>
+        </div>
+
+        <div class="cart-drawer-body" id="cartItemsContainer">
+            <!-- Empty state injected by JS when empty -->
+        </div>
+
+        <div class="cart-drawer-footer">
+            <div class="promo-box">
+                <input type="text" id="couponInput" placeholder="Promo code (try AFYNIX20)">
+                <button class="btn btn-sm btn-outline" id="applyCouponBtn">Apply</button>
+            </div>
+            <div class="summary-line">
+                <span>Subtotal</span>
+                <strong id="cartSubtotal">$0.00</strong>
+            </div>
+            <div class="summary-line" id="discountRow" style="display:none; color:var(--color-status-success);">
+                <span>Discount (20% OFF)</span>
+                <strong id="cartDiscount">-$0.00</strong>
+            </div>
+            <div class="summary-line">
+                <span>Estimated Shipping</span>
+                <strong style="color:var(--color-status-success);">FREE</strong>
+            </div>
+            <div class="summary-line total-line">
+                <span>Total</span>
+                <strong id="cartTotal">$0.00</strong>
+            </div>
+            <button class="btn btn-primary btn-full btn-lg" id="checkoutBtn" disabled>Proceed to Checkout</button>
+        </div>
+    </aside>
+
+    <!-- Checkout Modal -->
+    <div class="modal-overlay" id="checkoutModal">
+        <div class="modal-card glass-card">
+            <div class="modal-header">
+                <h3>Complete Your Order</h3>
+                <button class="close-btn" id="closeModalBtn">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="checkoutForm">
+                    <div class="form-group">
+                        <label for="custName">Full Name</label>
+                        <input type="text" id="custName" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="custEmail">Email Address</label>
+                        <input type="email" id="custEmail" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="custAddress">Shipping Address</label>
+                        <input type="text" id="custAddress" placeholder="123 Main Street, City" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full btn-lg">Place Order Now</button>
+                </form>
+                <div id="checkoutStatus" class="form-status" style="margin-top:15px;"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-wrap">
+            <p>&copy; 2026 AuraBuds Inc. Afynix Digital Internship Portfolio Assignment (Week 2).</p>
+            <div class="footer-links">
+                <a href="../index.html">Back to Portfolio Hub</a>
+                <a href="#top">Back to top ↑</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>

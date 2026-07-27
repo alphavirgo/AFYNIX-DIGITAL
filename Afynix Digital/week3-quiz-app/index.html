@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevQuiz — Frontend Engineering Master Quiz</title>
+    <meta name="description" content="Test your HTML5, CSS3, and JavaScript knowledge with DevQuiz. Interactive web app built during Afynix Digital Internship Week 3.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="quiz-viewport">
+        <div class="quiz-card glass-card" id="quizCard">
+            <!-- Quiz Header -->
+            <header class="quiz-header">
+                <div class="quiz-nav">
+                    <a href="../index.html" class="back-to-hub-btn" title="Return to Internship Hub">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                        <span>Back to Hub</span>
+                    </a>
+                    <div class="streak-badge" id="streakBadge">⚡ Streak: 0</div>
+                </div>
+
+                <h1 class="quiz-title">DevQuiz Challenge</h1>
+                <p class="quiz-subtitle">Frontend Engineering &amp; Modern Web Standards</p>
+                
+                <!-- Animated Progress Bar -->
+                <div class="progress-wrap">
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" id="progressBar"></div>
+                    </div>
+                    <div class="progress-meta">
+                        <span id="progressText">Question 1 of 5</span>
+                        <span id="categoryBadge" class="category-pill">HTML5</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Question Body -->
+            <div id="questionContainer" class="question-container">
+                <h2 id="questionText" class="question-title">Loading question...</h2>
+                
+                <!-- Options Grid -->
+                <div class="options-grid" id="optionsGrid">
+                    <!-- Dynamic option buttons injected via JS -->
+                </div>
+
+                <!-- Explanation Box (Appears after answer selection) -->
+                <div id="explanationBox" class="explanation-box hidden" aria-live="polite">
+                    <strong id="explanationHeader">💡 Explanation:</strong>
+                    <p id="explanationText"></p>
+                </div>
+            </div>
+
+            <!-- Quiz Footer Actions -->
+            <footer class="quiz-footer">
+                <div class="score-display">Score: <strong id="liveScore">0</strong>/5</div>
+                <button id="nextBtn" class="btn btn-primary" style="display: none;">
+                    Next Question →
+                </button>
+            </footer>
+        </div>
+    </main>
+
+    <!-- Footer link back -->
+    <footer class="site-footer">
+        <p>&copy; 2026 DevQuiz. Afynix Digital Internship (Week 3 Assignment).</p>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
